@@ -1,7 +1,7 @@
 # How to Contribute
 ### (Open Visual Studio Code, Select your folder, Open integrated terminal { Ctrl + J } )
 A. Clone this repo (USE THIS COMMAND FOR THE FIRST USE ONLY):  
-`git clone git@github.com:Amogh4Git/CampusConnect.git`
+`git clone [git@github.com:Amogh4Git/CampusConnect.git](https://github.com/sagnikgoswami39/restored-campus)`
 
 1. Make Your Branch  
 `git checkout -b <your-branch-name>`    
